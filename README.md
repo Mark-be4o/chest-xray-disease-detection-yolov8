@@ -62,6 +62,10 @@ The notebook was run on Google Colab with a GPU. Downloading the data with `kagg
 - Try larger YOLOv8 variants, longer training and class-balancing strategies.
 - Compare against other detectors and report confidence intervals over several runs.
 
+## License
+
+MIT, see [LICENSE](LICENSE).
+
 ## Author
 
 Mark Ayman · [GitHub](https://github.com/Mark-be4o)
